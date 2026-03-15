@@ -1,64 +1,78 @@
-import Image from "next/image";
+import { contactConfig, companyLogos, heroContent, highlights, navItems, socialLinks, workCards } from "@/content/site";
+
+import { CompaniesStrip } from "@/components/ui/companies-strip";
+import { ContactForm } from "@/components/ui/contact-form";
+import { Hero } from "@/components/ui/hero";
+import { HighlightGrid } from "@/components/ui/highlight-grid";
+import { SocialStrip } from "@/components/ui/social-strip";
+import { TopNavPill } from "@/components/ui/top-nav-pill";
+import { WorkCard } from "@/components/ui/work-card";
+
+const caseStudies = workCards.filter((item) => item.category === "case-study").slice(0, 6);
+const articles = workCards.filter((item) => item.category === "article");
+const sideProjects = workCards.filter((item) => item.category === "side-project");
+const events = workCards.filter((item) => item.category === "event");
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="min-h-screen bg-background text-foreground">
+      <TopNavPill items={navItems} isHome />
+
+      <main>
+        <Hero hero={heroContent} socials={socialLinks} />
+        <CompaniesStrip items={companyLogos} />
+        <HighlightGrid items={highlights} />
+
+        <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-12" id="work-home">
+          <div className="space-y-2">
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">Case Studies</p>
+            <h2 className="text-4xl font-semibold tracking-tight">Selected Work</h2>
+          </div>
+          <div className="grid gap-5 lg:grid-cols-2">
+            {caseStudies.map((item) => (
+              <WorkCard key={item.id} item={item} />
+            ))}
+          </div>
+        </section>
+
+        <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-10">
+          <div className="space-y-2">
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">Articles</p>
+            <h2 className="text-4xl font-semibold tracking-tight">Writing and Insights</h2>
+          </div>
+          <div className="grid gap-5 lg:grid-cols-2">
+            {articles.map((item) => (
+              <WorkCard key={item.id} item={item} />
+            ))}
+          </div>
+        </section>
+
+        <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-10">
+          <div className="space-y-2">
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">Side Projects</p>
+            <h2 className="text-4xl font-semibold tracking-tight">Independent Builds</h2>
+          </div>
+          <div className="grid gap-5 lg:grid-cols-2">
+            {sideProjects.map((item) => (
+              <WorkCard key={item.id} item={item} />
+            ))}
+          </div>
+        </section>
+
+        <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-10">
+          <div className="space-y-2">
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">Events</p>
+            <h2 className="text-4xl font-semibold tracking-tight">Talks and Community</h2>
+          </div>
+          <div className="grid gap-5 lg:grid-cols-2">
+            {events.map((item) => (
+              <WorkCard key={item.id} item={item} />
+            ))}
+          </div>
+        </section>
+
+        <SocialStrip links={socialLinks} />
+        <ContactForm title={contactConfig.title} subtitle={contactConfig.subtitle} />
       </main>
     </div>
   );
