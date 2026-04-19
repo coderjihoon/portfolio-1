@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 
+import { useStableReducedMotion } from "@/lib/motion";
 import type { HeroContent, SocialLink } from "@/types/site";
 
 type HeroProps = {
@@ -11,18 +12,26 @@ type HeroProps = {
 };
 
 export function Hero({ hero, socials }: HeroProps) {
-  const reduced = useReducedMotion();
+  const reduced = useStableReducedMotion();
+  const headlineLines = hero.headline.split("\n");
 
   return (
-    <section className="mx-auto grid w-full max-w-[1270px] items-end gap-10 pb-2 pt-10 md:min-h-[720px] md:pt-16">
-      <div className="mx-auto flex max-w-4xl flex-col items-center gap-6 text-center">
+    <section className="mx-auto grid w-full max-w-[1270px] items-center gap-10 px-4 pt-10 md:min-h-[720px] md:px-6 md:pt-16 lg:grid-cols-[minmax(0,1fr)_minmax(420px,774px)] lg:gap-12 xl:px-0">
+      <div className="flex max-w-4xl flex-col items-start gap-6 text-left">
         <motion.h1
           initial={reduced ? false : { opacity: 0, y: 20 }}
           animate={reduced ? undefined : { opacity: 1, y: 0 }}
           transition={{ duration: 0.55, ease: "easeOut" }}
-          className="max-w-5xl text-balance font-semibold tracking-tight text-foreground text-[39px] leading-[1.03] min-[480px]:text-[44px] min-[768px]:text-[58px] min-[992px]:text-[72px] min-[1280px]:text-[80px]"
+          className="max-w-5xl break-keep font-semibold tracking-tight text-foreground text-[39px] leading-[1.03] min-[480px]:text-[44px] min-[768px]:text-[58px] min-[992px]:text-[72px] min-[1280px]:text-[80px]"
         >
-          {hero.headline}
+          {headlineLines.map((line, index) => (
+            <span
+              key={`${line}-${index}`}
+              className={`block ${index === 0 ? "whitespace-nowrap" : ""} ${index === headlineLines.length - 1 ? "font-black" : ""}`}
+            >
+              {line}
+            </span>
+          ))}
         </motion.h1>
 
         <motion.p
@@ -65,7 +74,7 @@ export function Hero({ hero, socials }: HeroProps) {
         initial={reduced ? false : { opacity: 0, y: 18 }}
         animate={reduced ? undefined : { opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.28, ease: "easeOut" }}
-        className="mx-auto"
+        className="mx-auto w-full lg:mx-0 lg:justify-self-end"
       >
         <Image
           src={hero.imageSrc}
@@ -73,7 +82,7 @@ export function Hero({ hero, socials }: HeroProps) {
           width={860}
           height={720}
           priority
-          className="h-auto w-full max-w-[774px] object-contain"
+          className="block h-auto w-full max-w-[774px] object-contain"
         />
       </motion.div>
     </section>

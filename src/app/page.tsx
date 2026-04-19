@@ -25,8 +25,8 @@ export default function Home() {
 
         <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-12" id="work-home">
           <div className="space-y-2">
-            <p className="text-sm uppercase tracking-wide text-muted-foreground">Case Studies</p>
-            <h2 className="text-4xl font-semibold tracking-tight">Selected Work</h2>
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">케이스 스터디</p>
+            <h2 className="text-4xl font-semibold tracking-tight">주요 프로젝트</h2>
           </div>
           <div className="grid gap-5 lg:grid-cols-2">
             {caseStudies.map((item) => (
@@ -37,8 +37,8 @@ export default function Home() {
 
         <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-10">
           <div className="space-y-2">
-            <p className="text-sm uppercase tracking-wide text-muted-foreground">Articles</p>
-            <h2 className="text-4xl font-semibold tracking-tight">Writing and Insights</h2>
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">아티클</p>
+            <h2 className="text-4xl font-semibold tracking-tight">글과 인사이트</h2>
           </div>
           <div className="grid gap-5 lg:grid-cols-2">
             {articles.map((item) => (
@@ -49,8 +49,8 @@ export default function Home() {
 
         <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-10">
           <div className="space-y-2">
-            <p className="text-sm uppercase tracking-wide text-muted-foreground">Side Projects</p>
-            <h2 className="text-4xl font-semibold tracking-tight">Independent Builds</h2>
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">사이드 프로젝트</p>
+            <h2 className="text-4xl font-semibold tracking-tight">개인 프로젝트</h2>
           </div>
           <div className="grid gap-5 lg:grid-cols-2">
             {sideProjects.map((item) => (
@@ -61,8 +61,8 @@ export default function Home() {
 
         <section className="mx-auto w-full max-w-[1424px] space-y-6 px-4 py-10">
           <div className="space-y-2">
-            <p className="text-sm uppercase tracking-wide text-muted-foreground">Events</p>
-            <h2 className="text-4xl font-semibold tracking-tight">Talks and Community</h2>
+            <p className="text-sm uppercase tracking-wide text-muted-foreground">강연 및 활동</p>
+            <h2 className="text-4xl font-semibold tracking-tight">강연과 커뮤니티</h2>
           </div>
           <div className="grid gap-5 lg:grid-cols-2">
             {events.map((item) => (

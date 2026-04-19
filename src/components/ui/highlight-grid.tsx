@@ -32,7 +32,7 @@ export function HighlightGrid({ items }: HighlightGridProps) {
                     rel="noreferrer noopener"
                     className="inline-flex items-center gap-2 text-sm font-medium text-foreground/90 transition hover:text-foreground"
                   >
-                    See more
+                    더 보기
                     <Image src="/assets/jonnyczar/icons/arrow-tiny.svg" alt="arrow" width={16} height={16} />
                   </a>
                 ) : (
@@ -40,7 +40,7 @@ export function HighlightGrid({ items }: HighlightGridProps) {
                     href={item.href}
                     className="inline-flex items-center gap-2 text-sm font-medium text-foreground/90 transition hover:text-foreground"
                   >
-                    See more
+                    더 보기
                     <Image src="/assets/jonnyczar/icons/arrow-tiny.svg" alt="arrow" width={16} height={16} />
                   </Link>
                 )}

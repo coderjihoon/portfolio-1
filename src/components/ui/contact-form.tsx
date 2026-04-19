@@ -34,8 +34,8 @@ export function ContactForm({ title, subtitle }: ContactFormProps) {
     const parsed = contactPayloadSchema.safeParse(form);
 
     if (!parsed.success) {
-      setStatusMessage("Please check your input fields.");
-      toast.error("Please check your input fields.");
+      setStatusMessage("입력 내용을 다시 확인해주세요.");
+      toast.error("입력 내용을 다시 확인해주세요.");
       return;
     }
 
@@ -52,14 +52,14 @@ export function ContactForm({ title, subtitle }: ContactFormProps) {
       const data = (await response.json()) as { ok: boolean; error?: string };
 
       if (!response.ok || !data.ok) {
-        throw new Error(data.error ?? "Failed to submit.");
+        throw new Error(data.error ?? "문의 전송에 실패했습니다.");
       }
 
       setForm({ name: "", email: "", message: "" });
-      setStatusMessage("Thank you! Your submission has been received.");
-      toast.success("Message sent.");
+      setStatusMessage("문의가 정상적으로 접수되었습니다.");
+      toast.success("메시지가 전송되었습니다.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Unexpected error";
+      const message = error instanceof Error ? error.message : "예상치 못한 오류가 발생했습니다.";
       setStatusMessage(message);
       toast.error(message);
     } finally {
@@ -72,7 +72,7 @@ export function ContactForm({ title, subtitle }: ContactFormProps) {
       <div className="mx-auto w-full max-w-5xl rounded-2xl border border-border bg-card p-6 sm:p-10">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h2>
-          <p className="mt-3 text-muted-foreground">{subtitle}</p>
+          <p className="mt-3 whitespace-pre-line text-muted-foreground">{subtitle}</p>
         </div>
 
         <form onSubmit={onSubmit} className="mx-auto mt-8 grid max-w-2xl gap-4">
@@ -80,14 +80,14 @@ export function ContactForm({ title, subtitle }: ContactFormProps) {
             <Input
               value={form.name}
               onChange={(event) => onChange("name", event.target.value)}
-              placeholder="Enter your name"
+              placeholder="이름을 입력해주세요"
               autoComplete="name"
             />
             <Input
               type="email"
               value={form.email}
               onChange={(event) => onChange("email", event.target.value)}
-              placeholder="Enter your email"
+              placeholder="이메일을 입력해주세요"
               autoComplete="email"
             />
           </div>
@@ -95,14 +95,14 @@ export function ContactForm({ title, subtitle }: ContactFormProps) {
           <Textarea
             value={form.message}
             onChange={(event) => onChange("message", event.target.value)}
-            placeholder="Enter your message"
+            placeholder="메시지를 입력해주세요"
             rows={6}
           />
 
           <div className="flex items-center justify-between gap-3">
             <p className="text-sm text-muted-foreground">{statusMessage}</p>
             <Button type="submit" size="lg" disabled={submitting}>
-              {submitting ? "Sending..." : "Submit"}
+              {submitting ? "보내는 중..." : "보내기"}
             </Button>
           </div>
         </form>

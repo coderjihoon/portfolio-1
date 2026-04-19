@@ -13,7 +13,7 @@ export function WorkSidebar({ sections }: WorkSidebarProps) {
 
   return (
     <aside className="top-24 hidden h-fit rounded-2xl border border-border bg-card p-4 lg:sticky lg:block">
-      <h2 className="mb-4 text-sm font-semibold uppercase tracking-wide text-muted-foreground">Work Index</h2>
+      <h2 className="mb-4 text-sm font-semibold uppercase tracking-wide text-muted-foreground">프로젝트 인덱스</h2>
       <nav className="space-y-1">
         {sections.map((section) => {
           const active = section.id === activeId;

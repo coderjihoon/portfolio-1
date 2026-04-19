@@ -10,22 +10,22 @@ import type {
 } from "@/types/site";
 
 export const navItems: NavItem[] = [
-  { label: "Jonny Czar", href: "/" },
-  { label: "Highlights", href: "#Highlights" },
-  { label: "Work", href: "/work" },
+  { label: "Jiho Han", href: "/" },
+  { label: "주요 성과", href: "#Highlights" },
+  { label: "프로젝트", href: "/work" },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/jonnyczar/",
     external: true,
   },
-  { label: "Get in touch", href: "#Contact" },
+  { label: "문의하기", href: "#Contact" },
 ];
 
 export const heroContent: HeroContent = {
-  headline: "Jonny Czar is Product Design Manager at Atolls",
-  subcopy: "19 years of Design. Brazilian. Berlin-based.",
-  imageSrc: "/assets/jonnyczar/hero/jonny-hero.png",
-  imageAlt: "Jonny Czar portrait",
+  headline: "브랜드의 성장을\n시각화하는\n마케팅 기반 웹디자이너.",
+  subcopy: "12년차 디자이너로, 서울을 기반으로 활동하고 있습니다.",
+  imageSrc: "/assets/jonnyczar/hero/korean-hero-2.png",
+  imageAlt: "지호 한 인물 사진",
 };
 
 export const socialLinks: SocialLink[] = [
@@ -90,7 +90,7 @@ export const highlights: HighlightItem[] = [
     id: "apple-editors-choice",
     title: "Apple Editors' Choice",
     description:
-      "Worldpackers selected by Apple as one of the top Innovation made in Brazil apps, featured globally in the App Store.",
+      "Worldpackers는 Apple이 선정한 브라질 대표 혁신 앱 중 하나로 소개되며, App Store 전 세계 에디토리얼에 피처드되었습니다.",
     href: "/project/worldpackers-app",
     iconSrc: "/assets/jonnyczar/highlights/apple.svg",
   },
@@ -98,7 +98,7 @@ export const highlights: HighlightItem[] = [
     id: "app-of-the-day",
     title: "App of the Day — App Store",
     description:
-      "Worldpackers highlighted in the Travel category for exceptional user experience and community-driven features.",
+      "Worldpackers는 뛰어난 사용자 경험과 커뮤니티 중심 기능을 바탕으로 App Store 여행 카테고리에서 주목받았습니다.",
     href: "/project/worldpackers-app",
     iconSrc: "/assets/jonnyczar/highlights/app-store.svg",
   },
@@ -106,7 +106,7 @@ export const highlights: HighlightItem[] = [
     id: "ux-collective",
     title: "Featured in UX Collective — Essential Portfolios",
     description:
-      "Recognized as a benchmark for structure, clarity, and product storytelling.",
+      "구조, 명확성, 그리고 제품 스토리텔링 측면에서 모범적인 포트폴리오로 소개되었습니다.",
     href: "https://uxdesign.cc/50-essential-ux-portfolios-2019-edition-38d87fccd998",
     iconSrc: "/assets/jonnyczar/highlights/ux-collective.svg",
     external: true,
@@ -115,7 +115,7 @@ export const highlights: HighlightItem[] = [
     id: "n26",
     title: "Pushing Europe's banking further",
     description:
-      "N26 Alumni — Senior Product Designer owning Home and Transactions.",
+      "N26에서 Home과 Transactions 영역을 담당한 Senior Product Designer로 일했습니다.",
     href: "/project/n26-transactions",
     iconSrc: "/assets/jonnyczar/highlights/n26.png",
   },
@@ -123,7 +123,7 @@ export const highlights: HighlightItem[] = [
     id: "podcast",
     title: "Speaker — Produto Pelo Mundo Podcast",
     description:
-      "Conversations on the challenges of building products abroad as a Brazilian designer.",
+      "해외에서 제품을 만드는 브라질 디자이너로서의 경험과 도전에 대해 이야기했습니다.",
     href: "http://tun.in/tkXeMC",
     iconSrc: "/assets/jonnyczar/highlights/podcast.svg",
     external: true,
@@ -132,7 +132,7 @@ export const highlights: HighlightItem[] = [
     id: "ila",
     title: "Speaker — Interaction Latin America",
     description:
-      "Shared insights on designing for one of Brazil's largest banks with a team of 250+ designers.",
+      "250명 이상의 디자이너와 함께 브라질 최대 은행 중 하나의 서비스를 설계한 경험을 공유했습니다.",
     href: "https://www.interactionlatinamerica.com/",
     iconSrc: "/assets/jonnyczar/highlights/ila.svg",
     external: true,
@@ -141,7 +141,7 @@ export const highlights: HighlightItem[] = [
     id: "ux-speed-dating",
     title: "Host & Speaker — UX Speed Dating",
     description:
-      "Led workshops and usability sessions with 100+ participants over 3 hours of activities.",
+      "100명 이상의 참가자와 함께 3시간 동안 워크숍과 사용성 세션을 진행했습니다.",
     href: "/project/ux-speed-dating",
     iconSrc: "/assets/jonnyczar/highlights/uxsd.svg",
   },
@@ -149,17 +149,17 @@ export const highlights: HighlightItem[] = [
     id: "brand-assets",
     title: "Brand Asset Management",
     description:
-      "From the ground up, redesigning how 100,000 employees access Itaú brand assets.",
+      "10만 명 규모의 임직원이 Itaú 브랜드 자산에 접근하는 방식을 처음부터 다시 설계했습니다.",
     href: "/project/itau-brand-assets",
     iconSrc: "/assets/jonnyczar/cards/itau-app.png",
   },
 ];
 
 export const workSections: WorkSection[] = [
-  { id: "case-studies", title: "Case Studies", category: "case-study" },
-  { id: "articles", title: "Articles", category: "article" },
-  { id: "side-projects", title: "Side Projects", category: "side-project" },
-  { id: "events", title: "Events", category: "event" },
+  { id: "case-studies", title: "케이스 스터디", category: "case-study" },
+  { id: "articles", title: "아티클", category: "article" },
+  { id: "side-projects", title: "사이드 프로젝트", category: "side-project" },
+  { id: "events", title: "강연 및 활동", category: "event" },
 ];
 
 export const workCards: WorkCard[] = [
@@ -168,15 +168,15 @@ export const workCards: WorkCard[] = [
     sectionId: "case-studies",
     category: "case-study",
     title: "N26 Transactions",
-    subtitle: "Designing one of Europe\'s most critical finance journeys",
+    subtitle: "유럽 핵심 금융 여정 중 하나를 다시 설계한 프로젝트",
     description:
-      "Redesigned account overview and transactions flow for higher clarity and daily retention.",
+      "계좌 개요와 거래 흐름을 재설계해 이해도를 높이고 일상 사용성을 강화했습니다.",
     href: "/project/n26-transactions",
-    imageSrc: "/assets/jonnyczar/highlights/n26.png",
+    imageSrc: "/assets/jonnyczar/highlights/ui1.jpeg",
     theme: "dark",
     stats: [
-      { label: "users impacted", value: "+8M" },
-      { label: "task completion", value: "+19%" },
+      { label: "영향 사용자", value: "+8M" },
+      { label: "과업 완료율", value: "+19%" },
     ],
   },
   {
@@ -184,15 +184,15 @@ export const workCards: WorkCard[] = [
     sectionId: "case-studies",
     category: "case-study",
     title: "Worldpackers App",
-    subtitle: "Community-first travel UX at scale",
+    subtitle: "커뮤니티 중심의 여행 UX를 확장하다",
     description:
-      "From onboarding to conversion, improving trust and actionability in traveler journeys.",
+      "온보딩부터 전환까지, 여행자의 신뢰와 행동 전환을 높이는 경험을 설계했습니다.",
     href: "/project/worldpackers-app",
-    imageSrc: "/assets/jonnyczar/highlights/app-store.svg",
+    imageSrc: "/assets/jonnyczar/highlights/ui3.jpeg",
     theme: "default",
     stats: [
-      { label: "store highlight", value: "App of the Day" },
-      { label: "design cycle", value: "6 months" },
+      { label: "스토어 성과", value: "App of the Day" },
+      { label: "디자인 기간", value: "6개월" },
     ],
   },
   {
@@ -200,62 +200,53 @@ export const workCards: WorkCard[] = [
     sectionId: "case-studies",
     category: "case-study",
     title: "Bookify",
-    subtitle: "Designing for discovery and checkout conversion",
+    subtitle: "탐색 경험과 결제 전환을 개선한 설계",
     description:
-      "A full redesign of browsing and booking journeys with stronger recommendation patterns.",
+      "탐색부터 예약까지의 여정을 전면 개편하고 추천 경험을 강화했습니다.",
     href: "/project/bookify",
-    imageSrc: "/assets/jonnyczar/cards/bookify-hand.png",
+    imageSrc: "/assets/jonnyczar/highlights/ui2.jpeg",
     theme: "blue",
+    stats: [
+      { label: "고객 수", value: "+12M" },
+      { label: "월 방문자 수", value: "+51M" },
+    ],
   },
   {
     id: "pepper",
     sectionId: "case-studies",
     category: "case-study",
     title: "Pepper deals",
-    subtitle: "Making your money go further",
+    subtitle: "더 현명한 소비를 돕는 경험",
     description:
-      "Redesigning the main listing page for one of the largest shopping communities in the world.",
+      "세계 최대 규모의 쇼핑 커뮤니티 중 하나를 위해 메인 리스트 경험을 재설계했습니다.",
     href: "/project/pepper",
-    imageSrc: "/assets/jonnyczar/cards/pepper-cover.png",
+    imageSrc: "/assets/jonnyczar/highlights/ui4.jpeg",
     theme: "white",
     stats: [
-      { label: "customers", value: "+25M" },
-      { label: "monthly visitors", value: "+80M" },
+      { label: "고객 수", value: "+25M" },
+      { label: "월 방문자 수", value: "+80M" },
     ],
-  },
-  {
-    id: "itau-brand-assets",
-    sectionId: "case-studies",
-    category: "case-study",
-    title: "Brand Asset Management",
-    subtitle: "Redesigning enterprise brand operations",
-    description:
-      "Reworked access and governance across a 100,000-employee ecosystem.",
-    href: "/project/itau-brand-assets",
-    imageSrc: "/assets/jonnyczar/cards/itau-brand.svg",
-    theme: "orange",
-    status: "restricted",
   },
   {
     id: "power-of-visual",
     sectionId: "articles",
     category: "article",
-    title: "The power of visual in product design",
-    subtitle: "How visuals shape recognition and memory",
+    title: "제품 디자인에서 비주얼의 힘",
+    subtitle: "비주얼이 인지와 기억에 미치는 영향",
     description:
-      "A long-form article on how visual hierarchy affects product understanding.",
+      "시각적 위계가 제품 이해도에 어떤 영향을 주는지 다룬 장문의 아티클입니다.",
     href: "/project/power-of-visual",
-    imageSrc: "/assets/jonnyczar/cards/power-of-visual.png",
+    imageSrc: "/assets/jonnyczar/highlights/ui5.jpg",
     theme: "blue",
   },
   {
     id: "design-critique",
     sectionId: "articles",
     category: "article",
-    title: "Mastering Design Critiques",
-    subtitle: "Team rituals that ship better products",
+    title: "디자인 크리틱 제대로 하기",
+    subtitle: "더 나은 제품을 만드는 팀 크리틱 방식",
     description:
-      "Checklists and methods from facilitating critique sessions with 60+ designers.",
+      "60명 이상의 디자이너와 진행한 크리틱 세션에서 얻은 체크리스트와 운영 방법을 담았습니다.",
     href: "/project/design-critique",
     imageSrc: "/assets/jonnyczar/cards/design-critique.png",
     theme: "default",
@@ -264,38 +255,38 @@ export const workCards: WorkCard[] = [
     id: "design-event",
     sectionId: "articles",
     category: "article",
-    title: "Making every design event worth it",
-    subtitle: "Before, during, and after-event operating model",
+    title: "디자인 이벤트를 제대로 활용하는 방법",
+    subtitle: "행사 전, 중, 후를 잇는 실전 운영 모델",
     description:
-      "A practical framework to extract outcomes from conferences and meetups.",
+      "컨퍼런스와 밋업에서 실질적인 성과를 얻기 위한 실전 프레임워크입니다.",
     href: "/project/design-event",
     imageSrc: "/assets/jonnyczar/cards/design-event.jpg",
-    theme: "red",
+    theme: "green",
   },
   {
     id: "ux-speed-dating-event",
     sectionId: "events",
     category: "event",
     title: "UX Speed Dating",
-    subtitle: "Host & Speaker — Creating products people love",
+    subtitle: "Host & Speaker — 사람들이 좋아하는 제품 만들기",
     description:
-      "An event format combining workshop, user testing, and design networking in one program.",
+      "워크숍, 사용자 테스트, 디자인 네트워킹을 하나로 묶은 이벤트 형식입니다.",
     href: "/project/ux-speed-dating",
-    imageSrc: "/assets/jonnyczar/cards/ux-speed-dating.jpg",
+    imageSrc: "/assets/jonnyczar/highlights/ui6.jpeg",
     theme: "dark",
     stats: [
-      { label: "attendees", value: "+100" },
-      { label: "hands-on sessions", value: "3h" },
+      { label: "참가자", value: "+100" },
+      { label: "실습 세션", value: "3시간" },
     ],
   },
   {
     id: "whiteboard",
     sectionId: "side-projects",
     category: "side-project",
-    title: "Whiteboard Challenges Explained",
-    subtitle: "Ace your next UX job interview",
+    title: "화이트보드 과제 완전 정복",
+    subtitle: "다음 UX 면접을 더 잘 준비하는 방법",
     description:
-      "10 solved exercises, a reusable template, and a wireframe library for interview prep.",
+      "면접 준비를 위한 10개의 예제 풀이, 재사용 가능한 템플릿, 와이어프레임 라이브러리를 담았습니다.",
     href: "/project/whiteboard-challenges",
     imageSrc: "/assets/jonnyczar/cards/whiteboard.png",
     theme: "white",
@@ -305,30 +296,17 @@ export const workCards: WorkCard[] = [
     sectionId: "side-projects",
     category: "side-project",
     title: "Casa Janga",
-    subtitle: "Introducing Janga's house",
+    subtitle: "Janga's house를 소개합니다",
     description:
-      "A hospitality side project focused on clear booking UX and trust-building social proof.",
+      "명확한 예약 경험과 신뢰를 높이는 사회적 증거 설계에 집중한 호스피탈리티 사이드 프로젝트입니다.",
     href: "/project/casa-janga",
     imageSrc: "/assets/jonnyczar/cards/casa-janga.jpg",
     theme: "green",
   },
-  {
-    id: "ai-assistant",
-    sectionId: "case-studies",
-    category: "case-study",
-    title: "AI Assistant Experience",
-    subtitle: "Next-generation productivity workflows",
-    description:
-      "A design exploration for agentic product experiences and command-first UX.",
-    href: "/project/ai-assistant-experience",
-    imageSrc: "/assets/jonnyczar/hero/jonny-avatar-mobile.png",
-    theme: "default",
-    status: "coming-soon",
-  },
 ];
 
 export const contactConfig: ContactConfig = {
-  title: "Want to get in touch? Drop me a line",
+  title: "함께 이야기 나눠볼까요?",
   subtitle:
-    "Tell me what you are building and where design is currently blocked. I will reply within one business day.",
+    "무엇을 만들고 계신지, 그리고 현재 디자인에서 어떤 부분이 막혀 있는지 알려주세요.\n영업일 기준 1일 이내에 답변드리겠습니다.",
 };

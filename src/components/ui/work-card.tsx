@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 
+import { useStableReducedMotion } from "@/lib/motion";
 import { cn } from "@/lib/utils";
 import type { WorkCard as WorkCardType, WorkCardTheme } from "@/types/site";
 
@@ -14,9 +15,9 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/componen
 const themeStyles: Record<WorkCardTheme, string> = {
   default: "bg-card",
   white: "bg-background",
-  dark: "bg-foreground text-background [&_*]:text-background/90",
-  blue: "bg-primary text-primary-foreground [&_*]:text-primary-foreground/90",
-  red: "bg-destructive text-white [&_*]:text-white/90",
+  dark: "bg-foreground text-background",
+  blue: "bg-primary text-primary-foreground",
+  red: "bg-destructive text-white",
   green: "bg-secondary text-secondary-foreground",
   orange: "bg-accent text-accent-foreground",
 };
@@ -26,10 +27,23 @@ type WorkCardProps = {
 };
 
 export function WorkCard({ item }: WorkCardProps) {
-  const reduced = useReducedMotion();
+  const reduced = useStableReducedMotion();
   const isExternal = item.external;
-
-  const ctaLabel = item.status === "restricted" ? "Restricted" : item.status === "coming-soon" ? "Coming soon" : "Read more";
+  const categoryLabel =
+    item.category === "case-study"
+      ? "케이스 스터디"
+      : item.category === "side-project"
+        ? "사이드 프로젝트"
+        : item.category === "article"
+          ? "아티클"
+          : "강연 및 활동";
+  const statusLabel =
+    item.status === "restricted"
+      ? "비공개"
+      : item.status === "coming-soon"
+        ? "업데이트 예정"
+        : undefined;
+  const ctaLabel = item.status === "restricted" ? "비공개" : item.status === "coming-soon" ? "업데이트 예정" : "자세히 보기";
 
   const card = (
     <motion.div
@@ -43,11 +57,11 @@ export function WorkCard({ item }: WorkCardProps) {
         <CardHeader className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
             <Badge variant="secondary" className="capitalize">
-              {item.category.replace("-", " ")}
+              {categoryLabel}
             </Badge>
             {item.status && (
               <Badge variant="outline" className="capitalize">
-                {item.status.replace("-", " ")}
+                {statusLabel}
               </Badge>
             )}
           </div>
@@ -69,13 +83,13 @@ export function WorkCard({ item }: WorkCardProps) {
             </div>
           ) : null}
 
-          <div className="overflow-hidden rounded-2xl border border-current/10 bg-background/10">
+          <div className="aspect-video overflow-hidden rounded-2xl border border-current/10 bg-background/10">
             <Image
               src={item.imageSrc}
               alt={item.title}
               width={1200}
               height={700}
-              className="h-56 w-full object-cover"
+              className="h-full w-full object-cover"
             />
           </div>
         </CardContent>
